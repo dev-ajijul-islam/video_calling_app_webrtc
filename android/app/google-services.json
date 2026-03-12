@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "801153267490",
+    "project_id": "friendzy-social-f0857",
+    "storage_bucket": "friendzy-social-f0857.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801153267490:android:d17d337c7b28db95a1d77b",
+        "android_client_info": {
+          "package_name": "com.devajijulislam.friendzy.friendzy_social_media_getx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "801153267490-ski96k6k1tlmkha08vchjst5a7up95m8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devajijulislam.friendzy.friendzy_social_media_getx",
+            "certificate_hash": "8b38077962aea573772c7cfc1d951a5df7f1099f"
+          }
+        },
+        {
+          "client_id": "801153267490-bd268h9s9o6t1pcok4lsp2is1lqsm8h1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFpMS-QO1fViS8YzAO_kr43olSJVe3XVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "801153267490-bd268h9s9o6t1pcok4lsp2is1lqsm8h1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "801153267490-4ibsfjl6tu0d2l420s93r7cuegi7oe40.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devajijulislam.friendzy.friendzySocialMediaGetx"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801153267490:android:7fd8c83e6c3ae90fa1d77b",
+        "android_client_info": {
+          "package_name": "com.example.test_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "801153267490-bd268h9s9o6t1pcok4lsp2is1lqsm8h1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFpMS-QO1fViS8YzAO_kr43olSJVe3XVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "801153267490-bd268h9s9o6t1pcok4lsp2is1lqsm8h1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "801153267490-4ibsfjl6tu0d2l420s93r7cuegi7oe40.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devajijulislam.friendzy.friendzySocialMediaGetx"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
